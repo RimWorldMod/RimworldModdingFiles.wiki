@@ -10,8 +10,8 @@
 * Ticks
 
 | In-Game Time | Ticks | Real Time |
-|---|---|---|
-| 1 hour - | 1250 | 20s |
-| 1 day - 24 hours | 30000 | 8m20s |
-|  1 Season - 15 days | 900000 | 4h10m |
-| 1 Year - 4 seaons | 3600000 | 16h40m |
+|---|:---:|---|
+| **1 hour** - | 1250 | 20s |
+| **1 day** - 24 hours | 30000 | 8m20s |
+|  **1 Season** - 15 days | 900000 | 4h10m |
+| **1 Year** - 4 seaons | 3600000 | 16h40m |
