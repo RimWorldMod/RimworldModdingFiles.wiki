@@ -1,5 +1,5 @@
 #Hediff colors
-| Color | rgbA | HediffDef
+| Color | rgbA | HediffDef | 
 |---|---|---|
 |![(1,0,0.5)](https://i.imgur.com/ugeipkQ.png)|(1,0,0.5)|Alcohol
 |![Vibrant_violet.png](http://i.imgur.com/0cBKMXw.png)|(0.8, 0.8, 0.35)|InfectionBase, DiseaseBase, Heatstroke
@@ -9,3 +9,4 @@
 |![Bright_blue.png](http://i.imgur.com/88rFd5g.png)|(0.5, 0.5, 0.9)|AddedBodyPartBase
 |![Bright_purple.png](http://i.imgur.com/cCrKAyU.png)|(0.65, 0.3, 0.9)|ImplantHediffBase
 |![Medium_grey.png](http://i.imgur.com/ozpWkqO.png)|(0.5, 0.5, 0.5, 1)|MissingBodyPart
+||![palette.png](http://i.imgur.com/oDiABV8.png)|
