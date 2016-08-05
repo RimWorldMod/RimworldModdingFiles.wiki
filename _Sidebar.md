@@ -1,1 +1,2 @@
+* [[HediffDefs]]
 * [[RecipeDefs]]
