@@ -5,3 +5,13 @@
 
 # Working files
 * [Animal Table](https://docs.google.com/spreadsheets/d/13rgQecI_4Z6-olG9PCO-6uSVyC5cmXh6_Wp_v-Xt8FI/edit?usp=sharing) : Table reporting all animals and some of their characteristics 
+
+# Game mechanics
+* Ticks
+
+| In-Game Time | Ticks | Real Time |
+|---|---|---|
+| 1 hour - | 1250 | 20s |
+| 1 day - 24 hours | 30000 | 8m20s |
+|  1 Season - 15 days | 900000 | 4h10m |
+| 1 Year - 4 seaons | 3600000 | 16h40m |
