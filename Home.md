@@ -8,7 +8,7 @@
 
 # Game mechanics
 * Ticks
-
+![GenDate](https://files.slack.com/files-pri/T07L8SKEY-F234TTKNC/pasted_image_at_2016_08_19_03_56_pm.png)
 | In-Game Time | Ticks | Real Time |
 |---|:---:|---|
 | **1 hour** - | 1250 | 20s |
