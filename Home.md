@@ -9,9 +9,10 @@
 # Game mechanics
 * Ticks
 ![GenDate](https://files.slack.com/files-pri/T07L8SKEY-F234TTKNC/pasted_image_at_2016_08_19_03_56_pm.png)
+
 | In-Game Time | Ticks | Real Time |
 |---|:---:|---|
-| **1 hour** - | 1250 | 20s |
-| **1 day** - 24 hours | 30000 | 8m20s |
-|  **1 Season** - 15 days | 900000 | 4h10m |
-| **1 Year** - 4 seaons | 3600000 | 16h40m |
+| **1 hour** - | 2500 |  |
+| **1 day** - 24 hours | 60000 |  |
+|  **1 Season** - 15 days | 900000 |  |
+| **1 Year** - 4 seaons | 3600000 |  |
