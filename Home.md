@@ -5,8 +5,10 @@
 
 # Working files
 * [Animal Table](https://docs.google.com/spreadsheets/d/13rgQecI_4Z6-olG9PCO-6uSVyC5cmXh6_Wp_v-Xt8FI/edit?usp=sharing) : Table reporting all animals and some of their characteristics 
+
 # Definition
 Mtb = Mean time between - Mtb = 1/x
+
 # Game mechanics
 * Ticks    
 ![GenDate](http://i.imgur.com/UhmWMIL.png)
